@@ -1,191 +1,705 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Engineering portfolio of Breanna Nevarez — mechanical engineering, aerospace, hands-on projects, and space exploration.">
-  <title>Breanna Nevarez | Engineering Portfolio</title>
+  <meta name="description" content="Breanna Nevarez | Mechanical Engineering and Aerospace Portfolio. Hands-on engineering, MATLAB modeling, prototyping, and space exploration.">
+  <meta name="theme-color" content="#07111f">
+  <title>Breanna Nevarez | Aerospace Engineering Portfolio</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
+
+  <style>
+    .project-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .project-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      width: 100%;
+      height: 100%;
+    }
+
+    .project-gallery img {
+      width: 100%;
+      height: 100%;
+      min-height: 130px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .project-art {
+      overflow: hidden;
+    }
+
+    .project-info {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .project-tags {
+      display: block;
+    }
+
+    .project-card {
+      overflow: hidden;
+    }
+
+    .experience-description {
+      line-height: 1.7;
+    }
+
+    .hero-intro,
+    .about-copy p {
+      line-height: 1.8;
+    }
+
+    @media (max-width: 600px) {
+      .project-gallery img {
+        min-height: 95px;
+      }
+    }
+  </style>
 </head>
+
 <body>
+
   <div class="starfield" aria-hidden="true"></div>
+
+  <!-- NAVIGATION -->
   <header class="site-header">
-    <a class="wordmark" href="#home" aria-label="Breanna Nevarez home"><span class="wordmark-mark">BN</span><span>BREANNA NEVAREZ</span></a>
+    <a class="wordmark" href="#home" aria-label="Breanna Nevarez home">
+      <span class="wordmark-mark">BN</span>
+      <span>BREANNA NEVAREZ</span>
+    </a>
+
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
     <nav class="nav-links" aria-label="Main navigation">
       <a href="#about">ABOUT</a>
       <a href="#projects">PROJECTS</a>
       <a href="#experience">EXPERIENCE</a>
       <a href="#skills">SKILLS</a>
+      <a href="#resume">RESUME</a>
       <a class="nav-contact" href="#contact">CONTACT ↗</a>
     </nav>
   </header>
 
+
   <main>
+
+    <!-- HERO -->
     <section class="hero section-shell" id="home">
+
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> MECHANICAL ENGINEERING · AEROSPACE</p>
-        <h1>BUILDING<br><span>BEYOND</span><br>THE HORIZON.</h1>
-        <p class="hero-intro"> I'm a mechanical engineering student at Florida Polytechnic University with a passion for aerospace systems, hands-on hardware development, and human space exploration. I enjoy taking engineering concepts from the drawing board to physical hardware through prototyping, integration, and testing. </p>
+
+        <p class="eyebrow">
+          <span class="status-dot"></span>
+          MECHANICAL ENGINEERING · AEROSPACE
+        </p>
+
+        <h1>
+          BUILDING<br>
+          <span>BEYOND</span><br>
+          THE HORIZON.
+        </h1>
+
+        <p class="hero-intro">
+          I'm a mechanical engineering student at Florida Polytechnic
+          University with a passion for aerospace systems, hands-on
+          hardware development, and human space exploration.
+
+          I enjoy taking engineering concepts from the drawing board
+          to physical hardware through prototyping, integration,
+          and testing.
+        </p>
+
         <div class="hero-actions">
-          <a class="button button-primary" href="#projects">EXPLORE MY WORK <span>↘</span></a>
-          <a class="text-link" href="#contact">GET IN TOUCH ↗</a>
+          <a class="button button-primary" href="#projects">
+            EXPLORE MY WORK <span>↘</span>
+          </a>
+
+          <a class="text-link" href="#contact">
+            GET IN TOUCH ↗
+          </a>
         </div>
+
       </div>
-      <div class="hero-visual" aria-label="Abstract orbital spacecraft-inspired graphic">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
-        <div class="planet"><div class="planet-shade"></div></div>
-        <div class="satellite"><span></span></div>
+
+      <div class="hero-visual" aria-label="Spacecraft-inspired orbital graphic">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+
+        <div class="planet">
+          <div class="planet-shade"></div>
+        </div>
+
+        <div class="satellite">
+          <span></span>
+        </div>
+
         <div class="visual-label label-top">MISSION / 001</div>
         <div class="visual-label label-bottom">ENGINEERING THE POSSIBLE</div>
-        <div class="crosshair crosshair-a">+</div><div class="crosshair crosshair-b">+</div>
+
+        <div class="crosshair crosshair-a">+</div>
+        <div class="crosshair crosshair-b">+</div>
       </div>
-      <div class="hero-meta"><span>PORTFOLIO / 2026</span><span>FLORIDA, USA</span><span>SCROLL TO EXPLORE ↓</span></div>
+
+      <div class="hero-meta">
+        <span>ENGINEERING PORTFOLIO / 2026</span>
+        <span>FLORIDA, USA</span>
+        <span>SCROLL TO EXPLORE ↓</span>
+      </div>
+
     </section>
 
+
+    <!-- INTRODUCTION STRIP -->
     <section class="intro-strip">
-      <p>CURIOUS BY DESIGN.</p><p>HANDS-ON BY NATURE.</p><p>SPACE-BOUND BY AMBITION.</p>
+      <p>CURIOUS BY DESIGN.</p>
+      <p>HANDS-ON BY NATURE.</p>
+      <p>SPACE-BOUND BY AMBITION.</p>
     </section>
 
+
+    <!-- ABOUT -->
     <section class="content-section section-shell" id="about">
-      <div class="section-kicker"><span>01 / PROFILE</span><span>ABOUT ME</span></div>
+
+      <div class="section-kicker">
+        <span>01 / PROFILE</span>
+        <span>ABOUT ME</span>
+      </div>
+
       <div class="about-grid">
-        <h2>ENGINEERING<br>WITH <span>PURPOSE.</span></h2>
+
+        <h2>
+          ENGINEERING<br>
+          WITH <span>PURPOSE.</span>
+        </h2>
+
         <div class="about-copy">
-          <p class="large-copy">I’m interested in the intersection of mechanical systems, testing, integration, and space exploration.</p>
-          <p>My college experience has given me opportunities to design, prototype, analyze, and collaborate across engineering projects — from experimental hardware and instrumentation to aerospace-focused mission work.</p>
-          <p>I enjoy understanding how systems work, getting hands-on with hardware, and helping move a concept toward something that can be built, tested, and trusted.</p>
-          <a class="text-link" href="#experience">MORE ABOUT MY JOURNEY ↗</a>
+
+          <p class="large-copy">
+            I'm interested in the intersection of mechanical
+            systems, aerospace engineering, testing, and
+            human space exploration.
+          </p>
+
+          <p>
+            As a Mechanical Engineering student at Florida
+            Polytechnic University with an Aerospace concentration,
+            I've pursued opportunities to apply engineering
+            principles through hands-on projects, technical
+            research, and collaborative mission development.
+          </p>
+
+          <p>
+            My interests center on understanding how complex
+            systems work, developing physical hardware, and
+            helping move engineering concepts toward something
+            that can be built, integrated, and tested.
+          </p>
+
+          <a class="text-link" href="#experience">
+            MORE ABOUT MY JOURNEY ↗
+          </a>
+
         </div>
       </div>
     </section>
 
+
+    <!-- PROJECTS -->
     <section class="content-section projects-section" id="projects">
+
       <div class="section-shell">
-        <div class="section-kicker"><span>02 / SELECTED WORK</span><span>PROJECTS & RESEARCH</span></div>
-        <div class="section-heading-row"><h2>FROM CONCEPT<br>TO <span>HARDWARE.</span></h2><p>A selection of engineering projects, research, and mission-focused work. Each project page can grow to include photos, diagrams, design decisions, testing, and lessons learned.</p></div>
+
+        <div class="section-kicker">
+          <span>02 / SELECTED WORK</span>
+          <span>ENGINEERING PROJECTS</span>
+        </div>
+
+        <div class="section-heading-row">
+
+          <h2>
+            FROM CONCEPT<br>
+            TO <span>CREATION.</span>
+          </h2>
+
+          <p>
+            A selection of engineering work demonstrating
+            hands-on prototyping, mechanical systems, and
+            computational modeling.
+          </p>
+
+        </div>
+
+
         <div class="project-grid">
+
+          <!-- PROJECT 001: STIRLING ENGINE -->
           <article class="project-card project-featured">
-            <div class="project-art art-stirling"><span class="art-index">PROJECT / 001</span><div class="engine-ring"></div><div class="engine-core"></div><span class="art-caption">THERMAL → MECHANICAL</span></div>
-            <div class="project-info"><div class="project-type">MECHANICAL DESIGN · PROTOTYPING</div><h3>Gamma Stirling Engine</h3><p>Prototype development focused on torque requirements, mechanical function, and translating an engineering concept into working hardware.</p><span class="project-tags">PROTOTYPING / THERMODYNAMICS / TEAM LEAD</span></div>
+
+            <div class="project-art" style="height: 300px; padding: 0;">
+
+              <img
+                class="project-photo"
+                src="assets/gamma-stirling-engine-prototype.webp"
+                alt="Physical prototype of a Gamma Stirling engine constructed using a metal can, flywheel, and mechanical components"
+                loading="lazy"
+              >
+
+            </div>
+
+            <div class="project-info">
+
+              <div class="project-type">
+                MECHANICAL DESIGN · PROTOTYPING
+              </div>
+
+              <h3>Gamma Stirling Engine</h3>
+
+              <p>
+                Led prototype development of a Gamma Stirling
+                engine, focusing on torque requirements,
+                mechanical operation, and translating
+                thermodynamic principles into physical hardware.
+              </p>
+
+              <p>
+                The project provided hands-on experience with
+                mechanical assembly, prototype development,
+                and understanding the relationship between
+                thermal energy and mechanical motion.
+              </p>
+
+              <span class="project-tags">
+                PROTOTYPING / THERMODYNAMICS / MECHANICAL SYSTEMS
+              </span>
+
+            </div>
           </article>
+
+
+          <!-- PROJECT 002: RILA SOLAR SYSTEM -->
           <article class="project-card">
-            <div class="project-art art-wave"><span class="art-index">PROJECT / 002</span><div class="wave-lines"></div><span class="art-caption">SIGNAL / RESPONSE</span></div>
-            <div class="project-info"><div class="project-type">INSTRUMENTATION · EXPERIMENTAL SYSTEMS</div><h3>Resonant Spectroscopy System</h3><p>An experimental setup using a Teensy 4.0, piezoelectric discs, and servo actuation to investigate resonant response.</p><span class="project-tags">TEENSY / PIEZOELECTRICS / MATLAB</span></div>
+
+            <div class="project-art" style="height: 300px; padding: 0;">
+
+              <div class="project-gallery">
+
+                <img
+                  src="assets/rila-system-overview.webp"
+                  alt="MATLAB visualization of the Rila solar system and planetary orbits"
+                  loading="lazy"
+                >
+
+                <img
+                  src="assets/rila-system-orbit-detail.webp"
+                  alt="Detailed MATLAB visualization of the Rila system orbital arrangement"
+                  loading="lazy"
+                >
+
+                <img
+                  src="assets/rila-novus-moons.webp"
+                  alt="MATLAB visualization of Novus and its moons"
+                  loading="lazy"
+                >
+
+              </div>
+
+            </div>
+
+            <div class="project-info">
+
+              <div class="project-type">
+                MATLAB · COMPUTATIONAL MODELING
+              </div>
+
+              <h3>Rila Solar System</h3>
+
+              <p>
+                Developed a MATLAB-based visualization of the
+                Rila solar system, a fictional planetary system
+                created for a tabletop role-playing campaign.
+              </p>
+
+              <p>
+                The project combines computational modeling
+                and visual representation to bring a fictional
+                celestial environment to life, including
+                planetary arrangements, orbital paths,
+                and planetary features.
+              </p>
+
+              <span class="project-tags">
+                MATLAB / ORBITAL VISUALIZATION / MODELING
+              </span>
+
+            </div>
           </article>
-          <article class="project-card">
-            <div class="project-art art-space"><span class="art-index">MISSION / 004</span><div class="planet-small"></div><div class="orbit-small"></div><span class="art-caption">HUMAN SPACEFLIGHT</span></div>
-            <div class="project-info"><div class="project-type">NASA L'SPACE · SYSTEMS ENGINEERING</div><h3>IMULAS</h3><p>Automated astronaut urine health-monitoring concept developed through NASA L'SPACE, with machine-learning architecture leadership.</p><span class="project-tags">REQUIREMENTS / RISK / MACHINE LEARNING</span></div>
-          </article>
-          <article class="project-card">
-            <div class="project-art art-rover"><span class="art-index">MISSION / 005</span><div class="rover-wheel wheel-a"></div><div class="rover-wheel wheel-b"></div><div class="rover-body"></div><span class="art-caption">SURFACE SYSTEMS</span></div>
-            <div class="project-info"><div class="project-type">AEROSPACE · MISSION OPERATIONS</div><h3>Mars Rover Mission Control</h3><p>Leadership and coordination work for a NASA JPL open-source Mars rover chapter assignment.</p><span class="project-tags">TEAM COORDINATION / ROVER SYSTEMS</span></div>
-          </article>
-          <article class="project-card">
-            <div class="project-art art-capstone"><span class="art-index">PROJECT / 006</span><div class="device-outline"></div><span class="art-caption">DESIGN → INTEGRATION</span></div>
-            <div class="project-info"><div class="project-type">CAPSTONE · INTEGRATION</div><h3>Medical Device Capstone</h3><p>Integration lead on a Boston Scientific-sponsored capstone project, coordinating prototype development and integration planning.</p><span class="project-tags">INTEGRATION / PROTOTYPING / TEAMWORK</span></div>
-          </article>
+
         </div>
-        <p class="section-note">Project descriptions are starting summaries. Add your own verified outcomes, individual contributions, images, and technical details before publishing.</p>
+
+        <p class="section-note">
+          Project galleries and technical descriptions can be
+          expanded with additional photographs, demonstrations,
+          engineering documentation, and project results.
+        </p>
+
       </div>
     </section>
 
+
+    <!-- EXPERIENCE -->
     <section class="content-section section-shell" id="experience">
-      <div class="section-kicker"><span>03 / EXPERIENCE</span><span>LEADERSHIP & INVOLVEMENT</span></div>
-      <h2>LEARNING BY<br><span>DOING.</span></h2>
+
+      <div class="section-kicker">
+        <span>03 / EXPERIENCE</span>
+        <span>RESEARCH & LEADERSHIP</span>
+      </div>
+
+      <h2>
+        LEARNING BY<br>
+        <span>DOING.</span>
+      </h2>
+
       <div class="timeline">
-  <article class="timeline-item">
-    <div class="timeline-date">NASA L'SPACE · MCA</div>
-    <div>
-      <h3>Mission Concept Academy — Program Analyst</h3>
-      <p>
-        Participated in NASA mission concept development and
-        engineering analysis, gaining experience in systems
-        engineering, technical assessments, risk identification,
-        and mission planning.
-      </p>
-    </div>
-    <span class="timeline-mark">01</span>
-  </article>
 
-  <article class="timeline-item">
-    <div class="timeline-date">NASA L'SPACE · NPWEE</div>
-    <div>
-      <h3>Microgravity Fluids Researcher</h3>
-      <p>
-        Contributed to research and concept development for
-        astronaut dental hygiene in microgravity, focusing on
-        teeth-cleaning strips designed for use during spaceflight.
-      </p>
-    </div>
-    <span class="timeline-mark">02</span>
-  </article>
 
-  <article class="timeline-item">
-    <div class="timeline-date">AIAA</div>
-    <div>
-      <h3>Future Student Chapter — Co-Founder & Treasurer</h3>
-      <p>
-        Co-founded and supported the student aerospace chapter,
-        overseeing financial responsibilities, budgeting,
-        expenses, and organizational activities.
-      </p>
-    </div>
-    <span class="timeline-mark">03</span>
-  </article>
+        <!-- NASA MCA -->
+        <article class="timeline-item">
 
-  <article class="timeline-item">
-    <div class="timeline-date">AEROSPACE INITIATIVE</div>
-    <div>
-      <h3>Treasurer</h3>
-      <p>
-        Supported student-led aerospace projects, organizational
-        planning, and technical engagement.
-      </p>
-    </div>
-    <span class="timeline-mark">04</span>
-  </article>
-</div>
+          <div class="timeline-date">
+            NASA L'SPACE · MCA
+          </div>
+
+          <div>
+
+            <h3>
+              Mission Concept Academy — Program Analyst
+            </h3>
+
+            <p class="experience-description">
+              Participated in NASA mission concept development
+              through the Mission Concept Academy. Worked with
+              mission planning and systems engineering concepts,
+              including risk identification, failure analysis,
+              requirements, and technical assessments.
+            </p>
+
+          </div>
+
+          <span class="timeline-mark">01</span>
+
+        </article>
+
+
+        <!-- NASA NPWEE -->
+        <article class="timeline-item">
+
+          <div class="timeline-date">
+            NASA L'SPACE · NPWEE
+          </div>
+
+          <div>
+
+            <h3>
+              Microgravity Fluids Researcher
+            </h3>
+
+            <p class="experience-description">
+              Contributed to research and concept development
+              focused on astronaut dental hygiene in microgravity.
+              The project explored teeth-cleaning strips designed
+              to support oral hygiene during spaceflight, with
+              consideration for fluid behavior and the
+              constraints of a microgravity environment.
+            </p>
+
+          </div>
+
+          <span class="timeline-mark">02</span>
+
+        </article>
+
+
+        <!-- AIAA -->
+        <article class="timeline-item">
+
+          <div class="timeline-date">
+            AIAA · STUDENT LEADERSHIP
+          </div>
+
+          <div>
+
+            <h3>
+              Future Student Chapter — Co-Founder & Treasurer
+            </h3>
+
+            <p class="experience-description">
+              Co-founded the Florida Polytechnic University
+              AIAA student chapter and support its financial
+              and organizational operations. Responsibilities
+              include budgeting, expense tracking, funding
+              requests, financial reporting, and supporting
+              aerospace-focused student activities.
+            </p>
+
+          </div>
+
+          <span class="timeline-mark">03</span>
+
+        </article>
+
+
+        <!-- AEROSPACE INITIATIVE -->
+        <article class="timeline-item">
+
+          <div class="timeline-date">
+            AEROSPACE INITIATIVE
+          </div>
+
+          <div>
+
+            <h3>
+              Treasurer
+            </h3>
+
+            <p class="experience-description">
+              Supported student-led aerospace initiatives
+              through financial coordination, organizational
+              planning, and involvement in technical and
+              educational activities.
+            </p>
+
+          </div>
+
+          <span class="timeline-mark">04</span>
+
+        </article>
+
+
+        <!-- MARS ROVER -->
+        <article class="timeline-item">
+
+          <div class="timeline-date">
+            AIAA · MARS ROVER PROJECT
+          </div>
+
+          <div>
+
+            <h3>
+              Mars Rover Mission Control Leader
+            </h3>
+
+            <p class="experience-description">
+              Supported the NASA JPL open-source Mars rover
+              chapter assignment through team coordination
+              and mission control leadership, helping organize
+              project activities and collaborative work.
+            </p>
+
+          </div>
+
+          <span class="timeline-mark">05</span>
+
+        </article>
+
+      </div>
     </section>
 
+
+    <!-- TECHNICAL SKILLS -->
     <section class="skills-section" id="skills">
+
       <div class="section-shell">
-        <div class="section-kicker"><span>04 / TOOLKIT</span><span>TECHNICAL SKILLS</span></div>
-        <h2>TOOLS OF THE<br><span>TRADE.</span></h2>
+
+        <div class="section-kicker">
+          <span>04 / TOOLKIT</span>
+          <span>TECHNICAL SKILLS</span>
+        </div>
+
+        <h2>
+          TOOLS OF THE<br>
+          <span>TRADE.</span>
+        </h2>
+
         <div class="skills-grid">
-          <div><span class="skill-number">01</span><h3>DESIGN & CAD</h3><p>SolidWorks · Siemens NX · AutoCAD</p></div>
-          <div><span class="skill-number">02</span><h3>ANALYSIS & CODE</h3><p>MATLAB · R · Femap · NASTRAN</p></div>
-          <div><span class="skill-number">03</span><h3>TEST & INSTRUMENTATION</h3><p>LabVIEW · Data acquisition · Experimental systems</p></div>
-          <div><span class="skill-number">04</span><h3>ENGINEERING PRACTICE</h3><p>Prototyping · Requirements · Risk assessment · Integration</p></div>
+
+          <div>
+            <span class="skill-number">01</span>
+            <h3>DESIGN & CAD</h3>
+            <p>
+              SolidWorks · Siemens NX · AutoCAD
+            </p>
+          </div>
+
+          <div>
+            <span class="skill-number">02</span>
+            <h3>ANALYSIS & CODE</h3>
+            <p>
+              MATLAB · R · Femap · NASTRAN
+            </p>
+          </div>
+
+          <div>
+            <span class="skill-number">03</span>
+            <h3>TEST & INSTRUMENTATION</h3>
+            <p>
+              LabVIEW · Data acquisition · Experimental systems
+            </p>
+          </div>
+
+          <div>
+            <span class="skill-number">04</span>
+            <h3>ENGINEERING PRACTICE</h3>
+            <p>
+              Prototyping · Requirements · Risk assessment ·
+              Systems engineering · Integration
+            </p>
+          </div>
+
         </div>
-        <p class="section-note">Update this list to reflect your current proficiency and the tools you can confidently discuss in an interview.</p>
+
+        <p class="section-note">
+          Technical skills reflect tools and methods used
+          throughout academic projects and engineering work.
+        </p>
+
       </div>
     </section>
 
+
+    <!-- RESUME -->
     <section class="content-section resume-section section-shell" id="resume">
-      <div class="section-kicker"><span>05 / CREDENTIALS</span><span>RESUME</span></div>
-      <div class="resume-panel"><div><p class="eyebrow">WANT THE FULL PICTURE?</p><h2>LET'S TALK<br><span>ENGINEERING.</span></h2><p>Download my resume for a concise overview of my education, experience, projects, and technical skills.</p></div><a class="button button-primary" href="assets/Breanna_Nevarez_Resume.pdf">VIEW RESUME <span>↗</span></a></div>
-      <p class="section-note">Add your PDF resume to the <code>assets</code> folder using the filename shown above.</p>
+
+      <div class="section-kicker">
+        <span>05 / CREDENTIALS</span>
+        <span>RESUME</span>
+      </div>
+
+      <div class="resume-panel">
+
+        <div>
+
+          <p class="eyebrow">
+            WANT THE FULL PICTURE?
+          </p>
+
+          <h2>
+            LET'S TALK<br>
+            <span>ENGINEERING.</span>
+          </h2>
+
+          <p>
+            Download my resume for a more detailed overview
+            of my education, engineering experience,
+            projects, and technical skills.
+          </p>
+
+        </div>
+
+        <a
+          class="button button-primary"
+          href="assets/Breanna_Nevarez_Resume.pdf"
+          target="_blank"
+          rel="noreferrer"
+        >
+          VIEW RESUME <span>↗</span>
+        </a>
+
+      </div>
+
+      <p class="section-note">
+        Add your PDF resume to the assets folder using the
+        filename shown above.
+      </p>
+
     </section>
 
+
+    <!-- CONTACT -->
     <section class="contact-section" id="contact">
+
       <div class="section-shell">
-        <div class="section-kicker"><span>06 / CONTACT</span><span>OPEN TO WHAT'S NEXT</span></div>
-        <p class="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p>
-        <h2>LET'S BUILD<br><span>WHAT'S NEXT.</span></h2>
-        <div class="contact-links">
-          <a href="mailto:YOUR.EMAIL@example.com">EMAIL ↗</a>
-          <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noreferrer">LINKEDIN ↗</a>
-          <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noreferrer">GITHUB ↗</a>
+
+        <div class="section-kicker">
+          <span>06 / CONTACT</span>
+          <span>OPEN TO WHAT'S NEXT</span>
         </div>
+
+        <p class="eyebrow">
+          HAVE A PROJECT OR OPPORTUNITY?
+        </p>
+
+        <h2>
+          LET'S BUILD<br>
+          <span>WHAT'S NEXT.</span>
+        </h2>
+
+        <div class="contact-links">
+
+          <!-- Replace with your professional email -->
+          <a href="mailto:YOUR.EMAIL@example.com">
+            EMAIL ↗
+          </a>
+
+          <!-- Replace with your LinkedIn URL -->
+          <a
+            href="https://www.linkedin.com/in/YOUR-LINKEDIN/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            LINKEDIN ↗
+          </a>
+
+          <!-- Replace with your GitHub profile URL -->
+          <a
+            href="https://github.com/YOUR-GITHUB-USERNAME"
+            target="_blank"
+            rel="noreferrer"
+          >
+            GITHUB ↗
+          </a>
+
+        </div>
+
       </div>
     </section>
+
   </main>
 
-  <footer class="site-footer"><span>© <span id="year"></span> BREANNA NEVAREZ</span><span>DESIGNED TO KEEP EXPLORING.</span><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <span>
+      © <span id="year"></span> BREANNA NEVAREZ
+    </span>
+
+    <span>
+      DESIGNED TO KEEP EXPLORING.
+    </span>
+
+    <a href="#home">
+      BACK TO TOP ↑
+    </a>
+
+  </footer>
+
 </body>
 </html>
