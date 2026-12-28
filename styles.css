@@ -1165,3 +1165,100 @@ h2 span {
     object-position: center;
     display: block;
 }
+
+
+/* =========================================
+   CERTIFICATIONS SECTION
+========================================= */
+
+.certifications-section {
+    position: relative;
+}
+
+.certification-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+.certification-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    min-width: 0;
+    padding: 2rem;
+    border: 1px solid rgba(120, 160, 190, 0.25);
+    background: rgba(12, 20, 34, 0.72);
+    transition: border-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.certification-card:hover {
+    border-color: #55b8f5;
+    transform: translateY(-4px);
+}
+
+.certification-number {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    color: #55b8f5;
+}
+
+.certification-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border: 1px solid rgba(85, 184, 245, 0.4);
+    color: #55b8f5;
+    font-size: 1.7rem;
+}
+
+.certification-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.certification-issuer {
+    margin: 0;
+    color: #55b8f5;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+}
+
+.certification-info h3 {
+    margin: 0;
+    color: #f1f4fa;
+    font-size: 1.35rem;
+}
+
+.certification-info p:not(.certification-issuer) {
+    margin: 0;
+    color: #a0aaba;
+    line-height: 1.7;
+}
+
+.certification-type {
+    margin-top: 0.5rem;
+    color: #7d899b;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+}
+
+@media (max-width: 700px) {
+    .certification-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certification-card {
+        padding: 1.5rem;
+    }
+}
+
