@@ -66,12 +66,54 @@
       line-height: 1.8;
     }
 
-    @media (max-width: 600px) {
+        @media (max-width: 600px) {
       .project-gallery img {
         min-height: 95px;
       }
     }
+
+    /* HERO SECTION SPACING FIX */
+    .hero-copy {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-actions {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .hero-meta {
+      position: relative !important;
+      inset: auto !important;
+      z-index: 1;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      width: 100%;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero-actions {
+        gap: 1rem;
+      }
+
+      .hero-meta {
+        margin-top: 2rem;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+    }
+
   </style>
+</head>
 </head>
 
 <body>
