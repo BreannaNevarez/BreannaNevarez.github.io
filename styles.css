@@ -514,12 +514,13 @@ h2 span {
 }
 
 
+
 /* ---------- PROJECT IMAGE AREA ---------- */
 
 .project-art {
   width: 100%;
-  aspect-ratio: 16 / 9;
   height: auto;
+  aspect-ratio: 16 / 9;
   position: relative;
   overflow: hidden;
   background: #000;
@@ -529,17 +530,23 @@ h2 span {
 /* ---------- PROJECT IMAGE GALLERY ---------- */
 
 .project-gallery {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
   height: 100%;
   padding: 0;
+  margin: 0;
   overflow: hidden;
 }
 
 .project-gallery img {
+  position: absolute;
+  inset: 0;
   display: block;
-  width: 100%;
-  height: 100%;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none;
   object-fit: contain;
   object-position: center;
   background: #000;
@@ -547,7 +554,7 @@ h2 span {
 
 /* Hide additional images */
 .project-gallery img:not(:first-child) {
-  display: none;
+  display: none !important;
 }
 
 /* Project image labels */
@@ -1124,11 +1131,6 @@ h2 span {
 /* Small phone screens */
 
 @media (max-width: 420px) {
-
-  .project-gallery {
-    gap: 6px;
-    padding: 8px;
-  }
 
   .project-gallery img {
     height: 190px;
